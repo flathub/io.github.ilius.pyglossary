@@ -81,8 +81,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/ilius/pyglossary.git
-        tag: 5.5.0
-        commit: 985f877c095a95cc85de106e0cfd893ca0639a8e
+        tag: 5.6.0
+        commit: 849a18e3329f605237585e3ad09665549cda3ae9
         x-checker-data:
           is-main-source: true
           type: anitya
